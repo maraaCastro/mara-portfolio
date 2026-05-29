@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+
+  --bg:        #181a20;
+  --bg-2:      #1c1e26;
+  --bg-card:   #20232e;
+  --bg-card-2: #252838;
+
+  --white:  #f5f6fa;
+  --gray-1: #d8dce8;
+  --gray-2: #9ba3c0;
+  --gray-3: #5c6480;
+  --gray-4: #353a52;
+  --gray-5: #252838;
+
+  --border:   rgba(255,255,255,0.07);
+  --border-2: rgba(255,255,255,0.13);
+
+  /* ── Blue accent ── */
+  --accent:        #2563eb;
+  --accent-hover:  #1d4ed8;
+  --accent-dim:    rgba(37, 99, 235, 0.15);
+  --accent-text:   #60a5fa;
+
+  --blue:       #2563eb;
+  --blue-bright:#3b82f6;
+  --blue-dim:   rgba(37, 99, 235, 0.15);
+  --blue-text:  #60a5fa;
+  --blue-glow:  rgba(37, 99, 235, 0.30);
+
+  --green:      #3ecf8e;
+  --green-dim:  rgba(62,207,142,0.10);
+  --green-text: #6ddba8;
+
+  --lavender:      #a78bfa;
+  --lavender-dim:  rgba(167,139,250,0.12);
+  --lavender-text: #c4b0fd;
+
+  --pink:      #f43f5e;
+  --pink-dim:  rgba(244,63,94,0.12);
+  --pink-text: #fb7185;
+
+  --radius-sm:   8px;
+  --radius-md:   14px;
+  --radius-lg:   20px;
+  --radius-xl:   28px;
+  --radius-pill: 100px;
+
+  --shadow-sm:     0 2px 8px rgba(0,0,0,0.35);
+  --shadow-md:     0 6px 24px rgba(0,0,0,0.4);
+  --shadow-lg:     0 16px 48px rgba(0,0,0,0.5);
+  --shadow-accent: 0 8px 28px rgba(37, 99, 235, 0.45);
+  --shadow-blue:   0 8px 28px rgba(37, 99, 235, 0.30);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-body); background: var(--bg); color: var(--white); line-height: 1.6; overflow-x: hidden; }
+a { text-decoration: none; color: inherit; }
+button { font-family: var(--font-body); }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-2); }
+::-webkit-scrollbar-thumb { background: var(--gray-4); border-radius: 10px; }
+::selection { background: rgba(37,99,235,0.25); color: var(--accent-text); }
